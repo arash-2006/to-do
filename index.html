@@ -1,9 +1,37 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ToDo Liste</title>
+    <title>My Cute To-Do App</title>
+    <link rel="stylesheet" href="/style/style.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="container">
+      <h1>✨ My Tasks</h1>
+
+      <div class="input-area">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Add a new task..."
+          autocomplete="off"
+        />
+        <button id="addBtn">Add Task</button>
+      </div>
+
+      <ul id="taskList" class="task-list">
+        <!-- Tasks will appear here -->
+      </ul>
+
+      <div class="stats">
+        <p>
+          <span id="completedCount">0</span> completed •
+          <span id="totalCount">0</span> total
+        </p>
+      </div>
+    </div>
+
+    <script src="/script/script.js"></script>
+  </body>
 </html>
